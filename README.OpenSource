@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "breakpad",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "d0b41ca2a38c7b14c4b7853254eb5bf3b4039691",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/breakpad/breakpad.git@d0b41ca2a38c7b14c4b7853254eb5bf3b4039691",
+        "Description": "第三方软件breakpad，崩溃报告系统库和工具集"
+    }
+]
